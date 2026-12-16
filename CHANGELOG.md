@@ -2,6 +2,13 @@
 
 ---
 
+## 2026-12-17 — Estado para el panel de webs
+**Tipo:** Mejora
+
+Nueva dirección pública `/api/estado` para que el panel de webs sepa si esta web llega a su base de datos.
+
+---
+
 ## 2026-10-11 — Editar la llegada (mensaje y foto) sin retomar
 
 **Tipo:** Mejora
